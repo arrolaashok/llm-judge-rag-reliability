@@ -1,0 +1,2585 @@
+[
+ {
+  "id":"56e11ba9cd28a01900c675d7",
+  "question":"What animals did Tesla care for?",
+  "gold_answers":[
+   "pigeons"
+  ],
+  "gold_doc":"p0220"
+ },
+ {
+  "id":"571093aba58dae1900cd6a5c",
+  "question":"What was Henry IV known as before taking the throne?",
+  "gold_answers":[
+   "Henry of Navarre"
+  ],
+  "gold_doc":"p0548"
+ },
+ {
+  "id":"57274ca8dd62a815002e9aa4",
+  "question":"Along with trusts, what other non-profits are allowed to run schools in India?",
+  "gold_answers":[
+   "societies"
+  ],
+  "gold_doc":"p1333"
+ },
+ {
+  "id":"56e10325cd28a01900c67435",
+  "question":"How many horsepower did Tesla's bladeless turbine have?",
+  "gold_answers":[
+   "200"
+  ],
+  "gold_doc":"p0196"
+ },
+ {
+  "id":"56bebe873aeaaa14008c933f",
+  "question":"What is the name of the program that provides contracting work to local companies?",
+  "gold_answers":[
+   "Business Connect"
+  ],
+  "gold_doc":"p0029"
+ },
+ {
+  "id":"56e0fb887aa994140058e869",
+  "question":"When did Tesla give a demonstration of his remote control boat?",
+  "gold_answers":[
+   "1898",
+   "In 1898,"
+  ],
+  "gold_doc":"p0184"
+ },
+ {
+  "id":"57266ab3dd62a815002e8434",
+  "question":"Who did the North declare for during the English civil war?",
+  "gold_answers":[
+   "the King",
+   "for the King"
+  ],
+  "gold_doc":"p0942"
+ },
+ {
+  "id":"57113c6da58dae1900cd6d32",
+  "question":"In what century did the history of the steam engine begin?",
+  "gold_answers":[
+   "first",
+   "first century AD"
+  ],
+  "gold_doc":"p0582"
+ },
+ {
+  "id":"5733d249d058e614000b6331",
+  "question":"Who increased British military resources in colonies?",
+  "gold_answers":[
+   "William Pitt"
+  ],
+  "gold_doc":"p1980"
+ },
+ {
+  "id":"5726a299dd62a815002e8b9e",
+  "question":"How many original treaties establishing the EU protected fundamental rights?",
+  "gold_answers":[
+   "None"
+  ],
+  "gold_doc":"p0767"
+ },
+ {
+  "id":"5727f18c3acd2414000df063",
+  "question":"How many actors have played Doctor Who?",
+  "gold_answers":[
+   "Twelve"
+  ],
+  "gold_doc":"p1446"
+ },
+ {
+  "id":"572940246aef051400154bec",
+  "question":"What other activities does the UNFCCC require the IPCC to run?",
+  "gold_answers":[
+   "the Data Distribution Centre and the National Greenhouse Gas Inventories Programme",
+   "Data Distribution Centre and the National Greenhouse Gas Inventories Programme"
+  ],
+  "gold_doc":"p1656"
+ },
+ {
+  "id":"56f8afbc9b226e1400dd0e05",
+  "question":"What was Luther's major work of 60,000 words on the Jews?",
+  "gold_answers":[
+   "Von den Juden und Ihren L\u00fcgen",
+   "treatise Von den Juden und Ihren L\u00fcgen"
+  ],
+  "gold_doc":"p0427"
+ },
+ {
+  "id":"57268066708984140094c821",
+  "question":"The analysis of stratigraphic sections such as drill cores is done by who?",
+  "gold_answers":[
+   "stratigraphers"
+  ],
+  "gold_doc":"p0930"
+ },
+ {
+  "id":"57274126dd62a815002e9a24",
+  "question":"What is the name of contemporary Mongolian currency?",
+  "gold_answers":[
+   "t\u00f6gr\u00f6g"
+  ],
+  "gold_doc":"p1192"
+ },
+ {
+  "id":"5726fa525951b619008f83f7",
+  "question":"What are the two symbols that signify pharmacy in English-speaking countries?",
+  "gold_answers":[
+   "the mortar and pestle and the \u211e (recipere) character",
+   "mortar and pestle and the \u211e (recipere) character"
+  ],
+  "gold_doc":"p1225"
+ },
+ {
+  "id":"5733a560d058e614000b5f77",
+  "question":"What did Artur Oppman give to the world?",
+  "gold_answers":[
+   "legend",
+   "The best-known legend"
+  ],
+  "gold_doc":"p0070"
+ },
+ {
+  "id":"57276f82dd62a815002e9cd0",
+  "question":"What was the Disneyland anthology series retitled in 1958?",
+  "gold_answers":[
+   "Walt Disney Presents"
+  ],
+  "gold_doc":"p1132"
+ },
+ {
+  "id":"56de3d594396321400ee26ca",
+  "question":"Where was Ralph earl of?",
+  "gold_answers":[
+   "Hereford"
+  ],
+  "gold_doc":"p0128"
+ },
+ {
+  "id":"570d529fb3d812140066d6bb",
+  "question":"What part do events in Victoria's economy  play? ",
+  "gold_answers":[
+   "tourism",
+   "big"
+  ],
+  "gold_doc":"p0529"
+ },
+ {
+  "id":"57337ddc4776f41900660bbb",
+  "question":"How far from Warsaw does the Vistula river's environment change noticeably? ",
+  "gold_answers":[
+   "15 kilometres",
+   "About 15 kilometres"
+  ],
+  "gold_doc":"p0056"
+ },
+ {
+  "id":"56f7eba8a6d7ea1400e172cd",
+  "question":"What educational study did Luther start to pursue and immediately  drop?",
+  "gold_answers":[
+   "law"
+  ],
+  "gold_doc":"p0351"
+ },
+ {
+  "id":"57285841ff5b5019007da19a",
+  "question":"How many research institutes does the university run on campus?",
+  "gold_answers":[
+   "12"
+  ],
+  "gold_doc":"p1526"
+ },
+ {
+  "id":"5728ec6a4b864d19001650aa",
+  "question":"Where in Las Vegas did a famous protest take place?",
+  "gold_answers":[
+   "Camp Mercury nuclear test site"
+  ],
+  "gold_doc":"p1293"
+ },
+ {
+  "id":"5726c4c8708984140094d0f5",
+  "question":"What was the capital of Khwarezmia before the Mongol invasion?",
+  "gold_answers":[
+   "Samarkand"
+  ],
+  "gold_doc":"p1169"
+ },
+ {
+  "id":"5727efabff5b5019007d98e2",
+  "question":"Who is the producer of Doctor Who?",
+  "gold_answers":[
+   "BBC"
+  ],
+  "gold_doc":"p1444"
+ },
+ {
+  "id":"56f80fdfaef2371900625d95",
+  "question":"To whom did Luther send a letter containing his 95 Theses?",
+  "gold_answers":[
+   "Archbishop Albrecht",
+   "Archbishop Albrecht of Mainz and Magdeburg"
+  ],
+  "gold_doc":"p0367"
+ },
+ {
+  "id":"57272ff2708984140094dabd",
+  "question":"Which pair of Genghis Khan's sons were most rivalrous?",
+  "gold_answers":[
+   "Chagatai and Jochi",
+   "Chagatai and Jochi)"
+  ],
+  "gold_doc":"p1177"
+ },
+ {
+  "id":"572746d3dd62a815002e9a66",
+  "question":"What did the Public Health Cigarette Smoking Act ban?",
+  "gold_answers":[
+   "cigarette advertising from all television and radio networks",
+   "cigarette advertising",
+   "1970"
+  ],
+  "gold_doc":"p1094"
+ },
+ {
+  "id":"56e7542f00c9c71400d76fbc",
+  "question":"What would a teacher assess the levels of a student on?",
+  "gold_answers":[
+   "particular skills",
+   "educational"
+  ],
+  "gold_doc":"p0299"
+ },
+ {
+  "id":"5725e748ec44d21400f3d733",
+  "question":"What type of homes is Fresno known for?",
+  "gold_answers":[
+   "early twentieth century homes",
+   "early twentieth century"
+  ],
+  "gold_doc":"p0849"
+ },
+ {
+  "id":"5728202c4b864d19001644ec",
+  "question":"What is it called when there is an active attempt to overthrow a government or belief system?",
+  "gold_answers":[
+   "Revolutionary civil disobedience"
+  ],
+  "gold_doc":"p1285"
+ },
+ {
+  "id":"57114b1a2419e31400955575",
+  "question":"What type of steam engine doesn't need valves to direct steam?",
+  "gold_answers":[
+   "oscillating cylinder",
+   "oscillating"
+  ],
+  "gold_doc":"p0590"
+ },
+ {
+  "id":"572a0bafaf94a219006aa765",
+  "question":"What does the utilitarian principle seek for the greatest number of people?",
+  "gold_answers":[
+   "the greatest good",
+   "greatest good",
+   "good"
+  ],
+  "gold_doc":"p1425"
+ },
+ {
+  "id":"572928bf6aef051400154af0",
+  "question":"How many gold medals did Kenya win during the Beijing Olympics?",
+  "gold_answers":[
+   "six gold",
+   "several",
+   "six"
+  ],
+  "gold_doc":"p1642"
+ },
+ {
+  "id":"57108ee6a58dae1900cd6a1a",
+  "question":"Where was the Gate of King Hugo?",
+  "gold_answers":[
+   "Tours"
+  ],
+  "gold_doc":"p0544"
+ },
+ {
+  "id":"56f8a4e99e9bad19000a0251",
+  "question":"What did Luther's answer to the antinomians reaffirms?",
+  "gold_answers":[
+   "second use of the law"
+  ],
+  "gold_doc":"p0422"
+ },
+ {
+  "id":"573408ef4776f41900661757",
+  "question":"When did the North American French and Indian War end?",
+  "gold_answers":[
+   "signing of the Treaty of Paris on 10 February 1763",
+   "10 February 1763"
+  ],
+  "gold_doc":"p2019"
+ },
+ {
+  "id":"56f85bb8aef237190062600f",
+  "question":"What did Luther try to avoid in setting up his church?",
+  "gold_answers":[
+   "extreme change",
+   "extreme change."
+  ],
+  "gold_doc":"p0393"
+ },
+ {
+  "id":"5730909d8ab72b1400f9c58a",
+  "question":"bassett focuses on what to illustrate his idea?",
+  "gold_answers":[
+   "nineteenth-century maps",
+   "the role of nineteenth-century maps",
+   "the role of nineteenth-century maps during the \"scramble for Africa\""
+  ],
+  "gold_doc":"p1897"
+ },
+ {
+  "id":"572673f5708984140094c69b",
+  "question":"What is another word for long, planar igneous intrusions?",
+  "gold_answers":[
+   "Dikes"
+  ],
+  "gold_doc":"p0923"
+ },
+ {
+  "id":"5725fcbe271a42140099d3ad",
+  "question":"What route connects Fresno with the California Central Valley?",
+  "gold_answers":[
+   "State Route 99"
+  ],
+  "gold_doc":"p0862"
+ },
+ {
+  "id":"57266cc9f1498d1400e8df53",
+  "question":"What did the Industrial Revolution cause to happen to Newcastle?",
+  "gold_answers":[
+   "urbanization",
+   "the urbanization of the city"
+  ],
+  "gold_doc":"p0943"
+ },
+ {
+  "id":"572a213e6aef0514001552ee",
+  "question":"What does the capabilities approach look at poverty as a form of?",
+  "gold_answers":[
+   "capability deprivation",
+   "\u201ccapability deprivation\u201d"
+  ],
+  "gold_doc":"p1442"
+ },
+ {
+  "id":"56e12477e3433e1400422c5e",
+  "question":"The issues of what era did Tesla's article talk about?",
+  "gold_answers":[
+   "post-World War I"
+  ],
+  "gold_doc":"p0233"
+ },
+ {
+  "id":"57276166dd62a815002e9bd8",
+  "question":"What percentage of prime-time TV viewership did the three big networks represent in 1980?",
+  "gold_answers":[
+   "90%"
+  ],
+  "gold_doc":"p1120"
+ },
+ {
+  "id":"56de0daecffd8e1900b4b595",
+  "question":"What was the name of the leader ennobled by Henry III",
+  "gold_answers":[
+   "Drogo"
+  ],
+  "gold_doc":"p0111"
+ },
+ {
+  "id":"5725da63ec44d21400f3d6ab",
+  "question":"Who was appointed to head a team to find the problems North America had regarding manned space flight?",
+  "gold_answers":[
+   "Samuel Phillips",
+   "Mueller"
+  ],
+  "gold_doc":"p0721"
+ },
+ {
+  "id":"56e1262fcd28a01900c67655",
+  "question":"Where can a lot Tesla's writings be found?",
+  "gold_answers":[
+   "the web",
+   "on the web",
+   "freely available on the web"
+  ],
+  "gold_doc":"p0237"
+ },
+ {
+  "id":"5725bb34271a42140099d0c7",
+  "question":"Who was elected President in November 1960?",
+  "gold_answers":[
+   "John F. Kennedy",
+   ", John F. Kennedy"
+  ],
+  "gold_doc":"p0693"
+ },
+ {
+  "id":"571ccc00dd7acb1400e4c15a",
+  "question":"What produces the high levels of oxygen on Earth?",
+  "gold_answers":[
+   "oxygen cycle",
+   "the oxygen cycle"
+  ],
+  "gold_doc":"p0649"
+ },
+ {
+  "id":"5730bdfe396df9190009630e",
+  "question":"Which task force states that pornography is harmful?",
+  "gold_answers":[
+   "The Sexual Ethics Task Force of The United Methodist Church"
+  ],
+  "gold_doc":"p1951"
+ },
+ {
+  "id":"572754dd708984140094dc3b",
+  "question":"As of 2008, about what percentage of Swedish students attended private schools?",
+  "gold_answers":[
+   "10",
+   "10%"
+  ],
+  "gold_doc":"p1343"
+ },
+ {
+  "id":"570d26efb3d812140066d48f",
+  "question":"What kind of representational system does the Victorian Legislative Council have?",
+  "gold_answers":[
+   "multi-member proportional",
+   "multi-member proportional representation system"
+  ],
+  "gold_doc":"p0507"
+ },
+ {
+  "id":"572918bd3f37b31900478016",
+  "question":"How much of the GDP was agriculture in 2005?",
+  "gold_answers":[
+   "24%"
+  ],
+  "gold_doc":"p1620"
+ },
+ {
+  "id":"57309bfb8ab72b1400f9c5e6",
+  "question":"Theories on imperialism use which country as a model?",
+  "gold_answers":[
+   "British"
+  ],
+  "gold_doc":"p1904"
+ },
+ {
+  "id":"57107932a58dae1900cd69ca",
+  "question":"When did Huguenots colonize in North America?",
+  "gold_answers":[
+   "1624"
+  ],
+  "gold_doc":"p0535"
+ },
+ {
+  "id":"573009a004bcaa1900d7704f",
+  "question":"When did the Rhine become borders with Francia?",
+  "gold_answers":[
+   "6th century"
+  ],
+  "gold_doc":"p1803"
+ },
+ {
+  "id":"57107d73b654c5140001f91d",
+  "question":"What proclamation abolished protestantism in France?",
+  "gold_answers":[
+   "Edict of Fontainebleau",
+   "the Edict of Fontainebleau"
+  ],
+  "gold_doc":"p0538"
+ },
+ {
+  "id":"56f7f15aa6d7ea1400e172eb",
+  "question":"When was Martin Luther ordained as a priest?",
+  "gold_answers":[
+   "1507"
+  ],
+  "gold_doc":"p0354"
+ },
+ {
+  "id":"572975511d046914007794a7",
+  "question":"What usually takes reenergized electrons?",
+  "gold_answers":[
+   "NADP+",
+   "photosystem I"
+  ],
+  "gold_doc":"p1721"
+ },
+ {
+  "id":"57283a392ca10214002da118",
+  "question":"Where is Doctor Who the record holder for most successful science fiction series of all time?",
+  "gold_answers":[
+   "Guinness World Records"
+  ],
+  "gold_doc":"p1503"
+ },
+ {
+  "id":"5727c94bff5b5019007d954a",
+  "question":"Which Florida city has the biggest population?",
+  "gold_answers":[
+   "Jacksonville"
+  ],
+  "gold_doc":"p1379"
+ },
+ {
+  "id":"57105da9a58dae1900cd699e",
+  "question":"Where was France's Huguenot population largely centered?",
+  "gold_answers":[
+   "the southern and central parts of France",
+   "southern and central parts of France,",
+   "about one-eighth"
+  ],
+  "gold_doc":"p0530"
+ },
+ {
+  "id":"5725c948ec44d21400f3d577",
+  "question":"What was the advantage that the LOR method produced in the event of a spacecraft failure?",
+  "gold_answers":[
+   "spacecraft to be used as a \"lifeboat\"",
+   "allowing the lander spacecraft to be used as a \"lifeboat",
+   "allowing the lander spacecraft to be used as a \"lifeboat\"",
+   "lifeboat"
+  ],
+  "gold_doc":"p0705"
+ },
+ {
+  "id":"5727311d5951b619008f86ab",
+  "question":"Jochi's death occurred in what year?",
+  "gold_answers":[
+   "1226"
+  ],
+  "gold_doc":"p1178"
+ },
+ {
+  "id":"5725db98ec44d21400f3d6c5",
+  "question":"Where is the neighborhood of Sunnyside located in Fresno?",
+  "gold_answers":[
+   "Fresno's far southeast side",
+   "far southeast side"
+  ],
+  "gold_doc":"p0845"
+ },
+ {
+  "id":"572968cf1d046914007793cb",
+  "question":"What is chloroplast DNA abbreviated as?",
+  "gold_answers":[
+   "ctDNA, or cpDNA",
+   "ctDNA"
+  ],
+  "gold_doc":"p1690"
+ },
+ {
+  "id":"571cd5b1dd7acb1400e4c17b",
+  "question":"What medical treatment is used to benefit patients with hearth and lung disorders?",
+  "gold_answers":[
+   "Oxygen therapy"
+  ],
+  "gold_doc":"p0654"
+ },
+ {
+  "id":"5726701add62a815002e84c8",
+  "question":"Rock units become thicker and shorten when placed under this type of compression. ",
+  "gold_answers":[
+   "horizontal compression",
+   "horizontal"
+  ],
+  "gold_doc":"p0921"
+ },
+ {
+  "id":"570602fa52bb89140068979e",
+  "question":"Southern California's distinctive regions are divided culturally, politically and what other trait?",
+  "gold_answers":[
+   "economically"
+  ],
+  "gold_doc":"p0464"
+ },
+ {
+  "id":"5726b2fcf1498d1400e8e7e4",
+  "question":"In which year did the V&A opened the first permanent architectural history gallery in the UK?",
+  "gold_answers":[
+   "2004"
+  ],
+  "gold_doc":"p1006"
+ },
+ {
+  "id":"5725cb4a89a1e219009abec8",
+  "question":"How many people was the CM designed to carry in the end?",
+  "gold_answers":[
+   "three",
+   "three astronauts"
+  ],
+  "gold_doc":"p0707"
+ },
+ {
+  "id":"57094b4f9928a814004714f6",
+  "question":"What consortium was BSkyB excluded from?",
+  "gold_answers":[
+   "ONdigital"
+  ],
+  "gold_doc":"p0485"
+ },
+ {
+  "id":"57286d7d4b864d19001649e0",
+  "question":"What minimalist composer is also a university graduate?",
+  "gold_answers":[
+   "Philip Glass"
+  ],
+  "gold_doc":"p1538"
+ },
+ {
+  "id":"573099f42461fd1900a9cef7",
+  "question":"In what year did John and Charles Wesley come to America to teach the gospel?",
+  "gold_answers":[
+   "1735",
+   "In 1735"
+  ],
+  "gold_doc":"p1928"
+ },
+ {
+  "id":"56e0fe85e3433e1400422a6a",
+  "question":"What natural phenomenon did Tesla create artificially? ",
+  "gold_answers":[
+   "lightning"
+  ],
+  "gold_doc":"p0188"
+ },
+ {
+  "id":"5737a5931c456719005744e7",
+  "question":"Where does centripetal force go?",
+  "gold_answers":[
+   "toward the center of the curving path",
+   "center of the curving path.",
+   "the center of the curving path",
+   "directed toward the center of the curving path"
+  ],
+  "gold_doc":"p2062"
+ },
+ {
+  "id":"56e748a200c9c71400d76f37",
+  "question":"What factor may make a teacher's role vary?",
+  "gold_answers":[
+   "cultures"
+  ],
+  "gold_doc":"p0289"
+ },
+ {
+  "id":"572fd8efb2c2fd14005684f9",
+  "question":"What is the number of Constituency MSPs?",
+  "gold_answers":[
+   "73"
+  ],
+  "gold_doc":"p1841"
+ },
+ {
+  "id":"57269d745951b619008f77d7",
+  "question":"What is the name of Newcastle's first full-time community radio station?",
+  "gold_answers":[
+   "NE1fm"
+  ],
+  "gold_doc":"p0986"
+ },
+ {
+  "id":"5725bdbe38643c19005acc39",
+  "question":"What sea were Ctenophores accidently introduced?",
+  "gold_answers":[
+   "the Black Sea",
+   "Black Sea"
+  ],
+  "gold_doc":"p0809"
+ },
+ {
+  "id":"57274a1edd62a815002e9a9a",
+  "question":"What article of the Grundgesetz grants the right to make private schools?",
+  "gold_answers":[
+   "7"
+  ],
+  "gold_doc":"p1329"
+ },
+ {
+  "id":"57339eb9d058e614000b5ef6",
+  "question":"What does the world's first Museum of Posters have one of the largest collections of in the world?",
+  "gold_answers":[
+   "art posters"
+  ],
+  "gold_doc":"p0065"
+ },
+ {
+  "id":"573083dc2461fd1900a9ce6d",
+  "question":"Imperialism is confused with what other term?",
+  "gold_answers":[
+   "colonialism"
+  ],
+  "gold_doc":"p1890"
+ },
+ {
+  "id":"56de1728cffd8e1900b4b5d7",
+  "question":"What was the Anglo-Norman language's final form?",
+  "gold_answers":[
+   "Modern English"
+  ],
+  "gold_doc":"p0124"
+ },
+ {
+  "id":"5733834ed058e614000b5c26",
+  "question":"When was Warsaw's first stock exchange established?",
+  "gold_answers":[
+   "1817"
+  ],
+  "gold_doc":"p0100"
+ },
+ {
+  "id":"57300e2604bcaa1900d770b7",
+  "question":"What Republic has maintained its control of Iran?",
+  "gold_answers":[
+   "Islamic",
+   "The Islamic Republic"
+  ],
+  "gold_doc":"p1865"
+ },
+ {
+  "id":"56e110c3cd28a01900c67531",
+  "question":"How old was Tesla when he died?",
+  "gold_answers":[
+   "86"
+  ],
+  "gold_doc":"p0212"
+ },
+ {
+  "id":"56e19557e3433e1400422fee",
+  "question":"What kind of graph is an example of an input used in a decision problem?",
+  "gold_answers":[
+   "arbitrary graph",
+   "arbitrary"
+  ],
+  "gold_doc":"p0247"
+ },
+ {
+  "id":"572ff5fcb2c2fd1400568657",
+  "question":"What is the name for the smaller streams along the region northern Germany?",
+  "gold_answers":[
+   "Rijn"
+  ],
+  "gold_doc":"p1782"
+ },
+ {
+  "id":"57377083c3c5551400e51edf",
+  "question":"What can scales and spring balances measure between two forces by using static equilibrium?",
+  "gold_answers":[
+   "forces",
+   "static equilibrium",
+   "force of gravity"
+  ],
+  "gold_doc":"p2038"
+ },
+ {
+  "id":"57269c06708984140094cba1",
+  "question":"Who was the designer of the Oriental Courts?",
+  "gold_answers":[
+   "Oriental Courts",
+   "Owen Jones"
+  ],
+  "gold_doc":"p0997"
+ },
+ {
+  "id":"572759665951b619008f8883",
+  "question":"What was the first US state to have compulsory education?",
+  "gold_answers":[
+   "Massachusetts"
+  ],
+  "gold_doc":"p1347"
+ },
+ {
+  "id":"56f7e9caaef2371900625c56",
+  "question":"Where did Martin Luther go to school?",
+  "gold_answers":[
+   "University of Erfurt"
+  ],
+  "gold_doc":"p0350"
+ },
+ {
+  "id":"5729686d1d046914007793c1",
+  "question":"Where did most chloroplasts come from?",
+  "gold_answers":[
+   "first set of endosymbiotic events"
+  ],
+  "gold_doc":"p1689"
+ },
+ {
+  "id":"57113be3a58dae1900cd6d28",
+  "question":"Who patented a steam engine in 1781?",
+  "gold_answers":[
+   "James Watt"
+  ],
+  "gold_doc":"p0581"
+ },
+ {
+  "id":"5727b0892ca10214002d93e8",
+  "question":"Ministers of what faith were trained by the university in early years?",
+  "gold_answers":[
+   "Puritan ministers",
+   "Puritan"
+  ],
+  "gold_doc":"p1353"
+ },
+ {
+  "id":"5725d51589a1e219009abf6e",
+  "question":"From what project groups were the Apollo astronauts selected?",
+  "gold_answers":[
+   "Mercury and Gemini",
+   "Mercury",
+   "Project Mercury and Gemini"
+  ],
+  "gold_doc":"p0715"
+ },
+ {
+  "id":"57283dbeff5b5019007d9fc6",
+  "question":"How many times has Doctor Who won the Hugo for Best Dramatic Presentation?",
+  "gold_answers":[
+   "six"
+  ],
+  "gold_doc":"p1506"
+ },
+ {
+  "id":"56e127bccd28a01900c6765b",
+  "question":"On which magazine's cover did Tesla appear in 1931",
+  "gold_answers":[
+   "Time magazine",
+   "Time"
+  ],
+  "gold_doc":"p0239"
+ },
+ {
+  "id":"57264fe65951b619008f6fa1",
+  "question":"What is the current status of the Haensch study?",
+  "gold_answers":[
+   "confirmed and amended"
+  ],
+  "gold_doc":"p0900"
+ },
+ {
+  "id":"57276576dd62a815002e9c18",
+  "question":"What are the only states where ABC doesn't have a licensed affiliate?",
+  "gold_answers":[
+   "New Jersey, Rhode Island and Delaware"
+  ],
+  "gold_doc":"p1124"
+ },
+ {
+  "id":"5728742cff5b5019007da246",
+  "question":"What Egyptologist was also apart of the university's faculty?",
+  "gold_answers":[
+   "James Henry Breasted"
+  ],
+  "gold_doc":"p1543"
+ },
+ {
+  "id":"572989846aef051400154fc0",
+  "question":"What function is related to prime numbers?",
+  "gold_answers":[
+   "The zeta function",
+   "zeta",
+   "zeta function"
+  ],
+  "gold_doc":"p1749"
+ },
+ {
+  "id":"572736625951b619008f86d1",
+  "question":"In which season did the ABC logo first appear as an on-screen bug?",
+  "gold_answers":[
+   "1993\u201394 season",
+   "1993\u201394"
+  ],
+  "gold_doc":"p1073"
+ },
+ {
+  "id":"572647d0708984140094c14b",
+  "question":"What is the jelly-like susbtance called?",
+  "gold_answers":[
+   "mesoglea"
+  ],
+  "gold_doc":"p0812"
+ },
+ {
+  "id":"5729506d6aef051400154cac",
+  "question":"Who said people involved in the ozone situation had \"a better understanding of scientific ignorance and uncertainties\"?",
+  "gold_answers":[
+   "Sheldon Ungar"
+  ],
+  "gold_doc":"p1667"
+ },
+ {
+  "id":"572756265951b619008f886d",
+  "question":"Up to what age do students in the United Kingdom attend preparatory schools?",
+  "gold_answers":[
+   "13"
+  ],
+  "gold_doc":"p1344"
+ },
+ {
+  "id":"5727fed73acd2414000df1a1",
+  "question":"Which show was voted most violent of the BBC shows in a 1972 survey?",
+  "gold_answers":[
+   "Doctor Who"
+  ],
+  "gold_doc":"p1456"
+ },
+ {
+  "id":"5729a3716aef05140015506a",
+  "question":"Which French composer wrote ametrical music using prime numbers?",
+  "gold_answers":[
+   "Olivier Messiaen"
+  ],
+  "gold_doc":"p1763"
+ },
+ {
+  "id":"57274e6a5951b619008f87f1",
+  "question":"Disney-ABC Television group merged with ABC Studios and what other entity in 2009?",
+  "gold_answers":[
+   "ABC Entertainment",
+   "ABC Studios"
+  ],
+  "gold_doc":"p1103"
+ },
+ {
+  "id":"5726a2445951b619008f7861",
+  "question":"What technique was used to decorate the east side of the building?",
+  "gold_answers":[
+   "sgraffito"
+  ],
+  "gold_doc":"p1000"
+ },
+ {
+  "id":"56f811bdaef2371900625d9f",
+  "question":"Which Pope sought to undermine Luther's theories?",
+  "gold_answers":[
+   "Pope Leo X",
+   "Leo X"
+  ],
+  "gold_doc":"p0368"
+ },
+ {
+  "id":"56f89a959b226e1400dd0c9d",
+  "question":"What book did Luther read in 1542?",
+  "gold_answers":[
+   "Qur'an"
+  ],
+  "gold_doc":"p0420"
+ },
+ {
+  "id":"56f84b68aef2371900625fa7",
+  "question":"What did Luther seek to restore?",
+  "gold_answers":[
+   "public order",
+   "public order,"
+  ],
+  "gold_doc":"p0383"
+ },
+ {
+  "id":"5725e36f89a1e219009ac038",
+  "question":"From what project did the Apollo 11 crew consist entirely of?",
+  "gold_answers":[
+   "Gemini",
+   "all-Gemini veteran",
+   "all-Gemini veteran crew"
+  ],
+  "gold_doc":"p0730"
+ },
+ {
+  "id":"56e768ce37bdd419002c3f67",
+  "question":"Where has there been very well-known cases of teacher misconduct?",
+  "gold_answers":[
+   "United States"
+  ],
+  "gold_doc":"p0321"
+ },
+ {
+  "id":"573796edc3c5551400e51f33",
+  "question":"What does stong force act upon?",
+  "gold_answers":[
+   "elementary particles"
+  ],
+  "gold_doc":"p2055"
+ },
+ {
+  "id":"5728fb002ca10214002dab6a",
+  "question":"What is a mechanical barrier in insects that protects the insect?",
+  "gold_answers":[
+   "exoskeleton"
+  ],
+  "gold_doc":"p1233"
+ },
+ {
+  "id":"5727e9523acd2414000def95",
+  "question":"What philosophy of thought  addresses wealth inequality?",
+  "gold_answers":[
+   "Neoclassical economics"
+  ],
+  "gold_doc":"p1402"
+ },
+ {
+  "id":"5733a45d4776f41900660f23",
+  "question":"What is polish for \"mermaid\"?",
+  "gold_answers":[
+   "syrenka"
+  ],
+  "gold_doc":"p0069"
+ },
+ {
+  "id":"57282f204b864d190016468a",
+  "question":"Who was the star of The Sarah Jane Adventures?",
+  "gold_answers":[
+   "Elisabeth Sladen"
+  ],
+  "gold_doc":"p1494"
+ },
+ {
+  "id":"57114f0050c2381900b54a65",
+  "question":"What devices have been credited as the moving force of the Industrial Revolution?",
+  "gold_answers":[
+   "Steam engines"
+  ],
+  "gold_doc":"p0593"
+ },
+ {
+  "id":"5726c19add62a815002e8f8a",
+  "question":"In which year did a toxic waste spill from a European ship prompt the Commission to look into legislation against waste?",
+  "gold_answers":[
+   "2006"
+  ],
+  "gold_doc":"p0782"
+ },
+ {
+  "id":"56e10fbacd28a01900c67509",
+  "question":"What kind of weapons did Tesla's treatise concern?",
+  "gold_answers":[
+   "charged particle beam weapons",
+   "charged particle beam"
+  ],
+  "gold_doc":"p0210"
+ },
+ {
+  "id":"57290ee2af94a219006a9fff",
+  "question":"When did Kibaki and Odinga sing an agreement on the formation of government?",
+  "gold_answers":[
+   "28 February 2008"
+  ],
+  "gold_doc":"p1610"
+ },
+ {
+  "id":"572825a92ca10214002d9efe",
+  "question":"Civil disobedients have chosen many different kinds of what type of behaviors?",
+  "gold_answers":[
+   "illegal",
+   "illegal acts"
+  ],
+  "gold_doc":"p1287"
+ },
+ {
+  "id":"5729f8516aef05140015516c",
+  "question":"Newborns are vulnerable to infection because they have no previous exposure to what?",
+  "gold_answers":[
+   "microbes"
+  ],
+  "gold_doc":"p1249"
+ },
+ {
+  "id":"573382d24776f41900660c37",
+  "question":"What is the city centre of Warsaw called in Polish?",
+  "gold_answers":[
+   "\u015ar\u00f3dmie\u015bcie"
+  ],
+  "gold_doc":"p0099"
+ },
+ {
+  "id":"572fd47fa23a5019007fca55",
+  "question":"What party forms the Scottish Parliament?",
+  "gold_answers":[
+   "hold the majority of seats",
+   "The party, or parties, that hold the majority of seats in the Parliament"
+  ],
+  "gold_doc":"p1837"
+ },
+ {
+  "id":"57267f1cdd62a815002e8740",
+  "question":"How many affiliated stations does ABC currently have?",
+  "gold_answers":[
+   "232",
+   "over 232"
+  ],
+  "gold_doc":"p1050"
+ },
+ {
+  "id":"57300a9a04bcaa1900d77063",
+  "question":"When was Rhineland subject to the Treaty of Versailles?",
+  "gold_answers":[
+   "end of World War I"
+  ],
+  "gold_doc":"p1805"
+ },
+ {
+  "id":"56f88c37aef2371900626176",
+  "question":"When did Philip I convene an assembly to set doctrine in the Protestant states?",
+  "gold_answers":[
+   "October 1529",
+   "1529"
+  ],
+  "gold_doc":"p0414"
+ },
+ {
+  "id":"56f8907faef23719006261b2",
+  "question":"When was the Augsburg Confession signed?",
+  "gold_answers":[
+   "1530"
+  ],
+  "gold_doc":"p0416"
+ },
+ {
+  "id":"5730a97a396df9190009625a",
+  "question":"When was the United Methodist Church created?",
+  "gold_answers":[
+   "April 23, 1968",
+   "On April 23, 1968",
+   "1968"
+  ],
+  "gold_doc":"p1933"
+ },
+ {
+  "id":"572822233acd2414000df555",
+  "question":"When did the earliest examples of civil disobedience as a whole occur?",
+  "gold_answers":[
+   "during the Roman Empire",
+   "Roman Empire",
+   "the Roman Empire"
+  ],
+  "gold_doc":"p1286"
+ },
+ {
+  "id":"57340549d058e614000b67dd",
+  "question":"In 1758 what was duc de Choiseul's plan for focused military efforts?",
+  "gold_answers":[
+   "invasion of Britain, to draw British resources away from North America and the European mainland",
+   "invasion of Britain",
+   "an invasion of Britain"
+  ],
+  "gold_doc":"p2016"
+ },
+ {
+  "id":"572a0e0e1d04691400779707",
+  "question":"What is negatively correlated to the duration of economic growth?",
+  "gold_answers":[
+   "inequality in wealth and income",
+   "wealth and income"
+  ],
+  "gold_doc":"p1428"
+ },
+ {
+  "id":"571099b2b654c5140001f9b3",
+  "question":"What were the two Huguenot neighborhoods created in Berlin?",
+  "gold_answers":[
+   "Dorotheenstadt and Friedrichstadt"
+  ],
+  "gold_doc":"p0554"
+ },
+ {
+  "id":"57276690708984140094dd01",
+  "question":"What entity began producing television series for ABC in 1962?",
+  "gold_answers":[
+   "ABC Circle Films"
+  ],
+  "gold_doc":"p1125"
+ },
+ {
+  "id":"56f8bd509b226e1400dd0eed",
+  "question":"What does Mark U. Edwards claim as a possible cause of Luther's antisemitism?",
+  "gold_answers":[
+   "declining state of mind",
+   "a declining state of mind",
+   "health deteriorated"
+  ],
+  "gold_doc":"p0433"
+ },
+ {
+  "id":"57274e0d708984140094dbe5",
+  "question":"The modern trend in design is toward integration of what?",
+  "gold_answers":[
+   "previously separated specialties",
+   "previously separated specialties, especially among large firms"
+  ],
+  "gold_doc":"p1310"
+ },
+ {
+  "id":"56e1fc57e3433e140042322c",
+  "question":"Problems capable of theoretical solutions but consuming unreasonable time in practical application are known as what?",
+  "gold_answers":[
+   "intractable problems",
+   "intractable"
+  ],
+  "gold_doc":"p0281"
+ },
+ {
+  "id":"5725ca35271a42140099d1c1",
+  "question":"What was the shape that Faget designed for the Apollo command module?",
+  "gold_answers":[
+   "cone-shaped",
+   "cone"
+  ],
+  "gold_doc":"p0706"
+ },
+ {
+  "id":"57269698dd62a815002e8a6c",
+  "question":"How many universities does Newcastle have?",
+  "gold_answers":[
+   "two"
+  ],
+  "gold_doc":"p0982"
+ },
+ {
+  "id":"572a0ecb1d04691400779717",
+  "question":"What do David Castlles-Quintana and Vicente Royuela do for a living?",
+  "gold_answers":[
+   "economists"
+  ],
+  "gold_doc":"p1429"
+ },
+ {
+  "id":"56e76b8337bdd419002c3f7f",
+  "question":"How many teachers were found to have felt occupational stress in a 2000 study?",
+  "gold_answers":[
+   "42%"
+  ],
+  "gold_doc":"p0324"
+ },
+ {
+  "id":"571114cfb654c5140001fb09",
+  "question":"Who became king in 1643?",
+  "gold_answers":[
+   "Louis XIV"
+  ],
+  "gold_doc":"p0567"
+ },
+ {
+  "id":"5725fb8138643c19005acf3f",
+  "question":"Why does Fresno only have UHF television stations?",
+  "gold_answers":[
+   "To avoid interference with existing VHF television stations"
+  ],
+  "gold_doc":"p0861"
+ },
+ {
+  "id":"572742daf1498d1400e8f550",
+  "question":"Who lead the 1968 special programming for ABC Radio's FM stations?",
+  "gold_answers":[
+   "Allen Shaw"
+  ],
+  "gold_doc":"p1089"
+ },
+ {
+  "id":"5725bae289a1e219009abd90",
+  "question":"How much can Ctenophores eat in one day?",
+  "gold_answers":[
+   "ten times their own weight"
+  ],
+  "gold_doc":"p0807"
+ },
+ {
+  "id":"56f848e0a6d7ea1400e1752f",
+  "question":"When did Luther return to Wittenberg?",
+  "gold_answers":[
+   "6 March 1522"
+  ],
+  "gold_doc":"p0381"
+ },
+ {
+  "id":"572821ceff5b5019007d9db2",
+  "question":"When was Doctor Who viewing at its highest level?",
+  "gold_answers":[
+   "During the ITV network strike of 1979",
+   "1979"
+  ],
+  "gold_doc":"p1486"
+ },
+ {
+  "id":"56e1a564cd28a01900c67a48",
+  "question":"Whose thesis states that the solution to a problem is solvable with reasonable resources assuming it allows for a polynomial time algorithm?",
+  "gold_answers":[
+   "Cobham's thesis",
+   "Cobham's",
+   "Cobham"
+  ],
+  "gold_doc":"p0251"
+ },
+ {
+  "id":"571127a5a58dae1900cd6cc4",
+  "question":"In what country was a full-scale working railway steam locomotive first invented?",
+  "gold_answers":[
+   "United Kingdom"
+  ],
+  "gold_doc":"p0576"
+ },
+ {
+  "id":"572973ccaf94a219006aa449",
+  "question":"How many major immune responses do plants have?",
+  "gold_answers":[
+   "two"
+  ],
+  "gold_doc":"p1717"
+ },
+ {
+  "id":"573092088ab72b1400f9c595",
+  "question":"During which era did the Aztec and Incan empires thrive?",
+  "gold_answers":[
+   "the pre-Columbian era",
+   "pre-Columbian",
+   "pre-Columbian era"
+  ],
+  "gold_doc":"p1898"
+ },
+ {
+  "id":"57309446396df919000961b8",
+  "question":"When did the age of Imperialism begin?",
+  "gold_answers":[
+   "around 1700",
+   "1700"
+  ],
+  "gold_doc":"p1900"
+ },
+ {
+  "id":"572958cc6aef051400154d2a",
+  "question":"What chloroplast lineage is Cyanophora in?",
+  "gold_answers":[
+   "glaucophyte",
+   "glaucophyte chloroplast group"
+  ],
+  "gold_doc":"p1676"
+ },
+ {
+  "id":"572869b84b864d19001649ae",
+  "question":"What did Kublai's government have to balance between?",
+  "gold_answers":[
+   "preserving Mongol interests in China and satisfying the demands of his Chinese subjects"
+  ],
+  "gold_doc":"p1553"
+ },
+ {
+  "id":"5737958ac3c5551400e51f29",
+  "question":"What is often misunderstood as the cause of matter rigidity?",
+  "gold_answers":[
+   "repulsion of like charges",
+   "repulsion of like charges under the influence of the electromagnetic force",
+   "the repulsion of like charges under the influence of the electromagnetic force"
+  ],
+  "gold_doc":"p2054"
+ },
+ {
+  "id":"5733f062d058e614000b6633",
+  "question":"Who invited Washington to dine with him?",
+  "gold_answers":[
+   "Jacques Legardeur de Saint-Pierre"
+  ],
+  "gold_doc":"p1998"
+ },
+ {
+  "id":"5733e8ae4776f419006614a6",
+  "question":"What Governor in charge of New France died in 1752?",
+  "gold_answers":[
+   "Marquis de la Jonqui\u00e8re"
+  ],
+  "gold_doc":"p1994"
+ },
+ {
+  "id":"56e751fb00c9c71400d76fa8",
+  "question":"What is another way of learning that is not formal?",
+  "gold_answers":[
+   "informal"
+  ],
+  "gold_doc":"p0297"
+ },
+ {
+  "id":"57092322efce8f15003a7db0",
+  "question":"What company was formed by the merger of Sky Television and British Satellite Broadcasting?",
+  "gold_answers":[
+   "BSkyB"
+  ],
+  "gold_doc":"p0483"
+ },
+ {
+  "id":"5726edecdd62a815002e957e",
+  "question":"What is one problem with internet pharmacies?",
+  "gold_answers":[
+   "the ease with which people, youth in particular, can obtain controlled substances",
+   "ease with which people, youth in particular, can obtain controlled substances"
+  ],
+  "gold_doc":"p1216"
+ },
+ {
+  "id":"5726769c708984140094c711",
+  "question":"What type of destination is the area around Grey's Monument?",
+  "gold_answers":[
+   "shopping",
+   "shopping destinations"
+  ],
+  "gold_doc":"p0952"
+ },
+ {
+  "id":"5730c52fb54a4f140068cc46",
+  "question":"In what country does some clergy in the UMC occasionally practice exorcism?",
+  "gold_answers":[
+   "Africa",
+   "The United Methodist Church in Africa."
+  ],
+  "gold_doc":"p1954"
+ },
+ {
+  "id":"572853e8ff5b5019007da188",
+  "question":"What is the name of the university's core curriculum?",
+  "gold_answers":[
+   "the Common Core",
+   "Common Core"
+  ],
+  "gold_doc":"p1523"
+ },
+ {
+  "id":"57284e9fff5b5019007da150",
+  "question":"What other locations can the Booth School of Business be found?",
+  "gold_answers":[
+   "Singapore, London, and the downtown Streeterville neighborhood of Chicago"
+  ],
+  "gold_doc":"p1519"
+ },
+ {
+  "id":"572949306aef051400154c68",
+  "question":"What danger did the IPCC understate?",
+  "gold_answers":[
+   "projected rises in sea levels",
+   "rises in sea levels"
+  ],
+  "gold_doc":"p1664"
+ },
+ {
+  "id":"57284d484b864d1900164900",
+  "question":"During what decade did the campus start to look more modern?",
+  "gold_answers":[
+   "the 1940s",
+   "After the 1940s"
+  ],
+  "gold_doc":"p1518"
+ },
+ {
+  "id":"5706149552bb891400689880",
+  "question":"Which team was suspended from the MLS?",
+  "gold_answers":[
+   "Chivas USA",
+   "Chivas"
+  ],
+  "gold_doc":"p0480"
+ },
+ {
+  "id":"5733db8dd058e614000b6428",
+  "question":"What was extent of Celeron's expedition?",
+  "gold_answers":[
+   "about 3,000 miles (4,800 km) between June and November 1749.",
+   "about 3,000 miles",
+   "3,000 miles"
+  ],
+  "gold_doc":"p1989"
+ },
+ {
+  "id":"56f8c7029e9bad19000a04a0",
+  "question":"To where was Luther's final journey?",
+  "gold_answers":[
+   "Mansfeld"
+  ],
+  "gold_doc":"p0438"
+ },
+ {
+  "id":"56e11044e3433e1400422b76",
+  "question":"What was Tesla afraid someone was trying to do with his invention?",
+  "gold_answers":[
+   "steal the invention",
+   "steal"
+  ],
+  "gold_doc":"p0211"
+ },
+ {
+  "id":"5727580bf1498d1400e8f69a",
+  "question":"Which Mongolian word meaning wide-spreading may have contributed to the appellation Genghis?",
+  "gold_answers":[
+   "tenggis"
+  ],
+  "gold_doc":"p1198"
+ },
+ {
+  "id":"5730005db2c2fd1400568703",
+  "question":"Who was an important figure in the twentieth-century Islamic revival in India?",
+  "gold_answers":[
+   "Sayyid Abul Ala Maududi"
+  ],
+  "gold_doc":"p1858"
+ },
+ {
+  "id":"571163172419e314009555e7",
+  "question":"What scientific field's theory has received contributions from the steam engine?",
+  "gold_answers":[
+   "thermodynamic",
+   "thermodynamic theory"
+  ],
+  "gold_doc":"p0614"
+ },
+ {
+  "id":"56de0ffd4396321400ee258d",
+  "question":"When did Herve serve as a Byzantine general?",
+  "gold_answers":[
+   "1050s",
+   "in the 1050s"
+  ],
+  "gold_doc":"p0115"
+ },
+ {
+  "id":"57286192ff5b5019007da1dc",
+  "question":"When did Khan establish the Great Yuan?",
+  "gold_answers":[
+   "1271"
+  ],
+  "gold_doc":"p1547"
+ },
+ {
+  "id":"572970c11d04691400779463",
+  "question":"How many prime numbers exist?",
+  "gold_answers":[
+   "infinitely many",
+   "infinitely"
+  ],
+  "gold_doc":"p1735"
+ },
+ {
+  "id":"57094ca7efce8f15003a7dd6",
+  "question":"What service did BSkyB chare additional subscription fees for?",
+  "gold_answers":[
+   "Sky+ PVR"
+  ],
+  "gold_doc":"p0486"
+ },
+ {
+  "id":"572680865951b619008f74e7",
+  "question":"What is the largest independent library outside of London?",
+  "gold_answers":[
+   "The Literary and Philosophical Society of Newcastle",
+   "The Literary and Philosophical Society of Newcastle upon Tyne"
+  ],
+  "gold_doc":"p0963"
+ },
+ {
+  "id":"572973f76aef051400154f0a",
+  "question":" Any even number larger than what cannot be considered prime?",
+  "gold_answers":[
+   "2"
+  ],
+  "gold_doc":"p1737"
+ },
+ {
+  "id":"5726afeb708984140094cdd7",
+  "question":"Which gallery was redesigned in the 1990s and later improved in 2002? ",
+  "gold_answers":[
+   "main silverware gallery",
+   "the main glass galleries and the main silverware gallery",
+   "silverware"
+  ],
+  "gold_doc":"p1004"
+ },
+ {
+  "id":"57269d68708984140094cbd7",
+  "question":"Who were responsible for the interior decorations of the Green Dining Room?",
+  "gold_answers":[
+   "Philip Webb and William Morris"
+  ],
+  "gold_doc":"p0998"
+ },
+ {
+  "id":"571136b8a58dae1900cd6d22",
+  "question":"Along with poppet valve gears, what type of gears utilized separate admission and exhaust valves to give ideal events?",
+  "gold_answers":[
+   "Corliss",
+   "patent valve"
+  ],
+  "gold_doc":"p0579"
+ },
+ {
+  "id":"5730285a04bcaa1900d77270",
+  "question":"One of FIS' agenda items was to force women to start doing what?",
+  "gold_answers":[
+   "staying home",
+   "staying home to alleviate the high rate of unemployment among young Algerian men"
+  ],
+  "gold_doc":"p1876"
+ },
+ {
+  "id":"57286bf84b864d19001649d4",
+  "question":"What alumni wrote \"The Closing of the American Mind\"?",
+  "gold_answers":[
+   "Allan Bloom"
+  ],
+  "gold_doc":"p1537"
+ },
+ {
+  "id":"5726e4eedd62a815002e9438",
+  "question":"When did the V&A acquired the Costiff collection?",
+  "gold_answers":[
+   "2002"
+  ],
+  "gold_doc":"p1027"
+ },
+ {
+  "id":"57308cf88ab72b1400f9c576",
+  "question":"Which theory suggested people in the tropics were uncivilized?",
+  "gold_answers":[
+   "environmental determinism"
+  ],
+  "gold_doc":"p1894"
+ },
+ {
+  "id":"5705eb3375f01819005e7764",
+  "question":"What is the name given to the district that is associated with the motion picture industry?",
+  "gold_answers":[
+   "Hollywood"
+  ],
+  "gold_doc":"p0450"
+ },
+ {
+  "id":"5727502f708984140094dc07",
+  "question":"Who are likely participants in creating an overall plan for the financial management of the building construction project?",
+  "gold_answers":[
+   "Mortgage bankers, accountants, and cost engineers"
+  ],
+  "gold_doc":"p1313"
+ },
+ {
+  "id":"57274971708984140094dbbb",
+  "question":"Along with the Anglican Church and Uniting Church, what religious denomination operates private schools in Australia?",
+  "gold_answers":[
+   "Presbyterian",
+   "Presbyterian Church"
+  ],
+  "gold_doc":"p1328"
+ },
+ {
+  "id":"5725b9db38643c19005acbe1",
+  "question":"What are Ctenophora commonly known as?",
+  "gold_answers":[
+   "comb jellies"
+  ],
+  "gold_doc":"p0806"
+ },
+ {
+  "id":"56de1563cffd8e1900b4b5c2",
+  "question":"When did the Normans attack Dyrrachium?",
+  "gold_answers":[
+   "1185",
+   "in 1185"
+  ],
+  "gold_doc":"p0120"
+ },
+ {
+  "id":"5727ee372ca10214002d99ec",
+  "question":"What increases with the increase of income inequality?",
+  "gold_answers":[
+   "entrepreneurship rates"
+  ],
+  "gold_doc":"p1406"
+ },
+ {
+  "id":"57297ed93f37b3190047845f",
+  "question":"What is one straightforward case of a probabilistic test?",
+  "gold_answers":[
+   "the Fermat primality test,",
+   "Fermat primality test",
+   "the Fermat primality test"
+  ],
+  "gold_doc":"p1744"
+ },
+ {
+  "id":"57292046af94a219006aa0bb",
+  "question":"What did Kenya reveil in 2030?",
+  "gold_answers":[
+   "Vision 2030"
+  ],
+  "gold_doc":"p1628"
+ },
+ {
+  "id":"5730b10b8ab72b1400f9c69f",
+  "question":"When did the General Conference go on record in support of the work of the Religious Coalition for Reproductive Choice?",
+  "gold_answers":[
+   "2008"
+  ],
+  "gold_doc":"p1941"
+ },
+ {
+  "id":"5729723c6aef051400154ee8",
+  "question":"What are chloroplasts in mesophyll cells specialized for?",
+  "gold_answers":[
+   "light reactions",
+   "each stage of photosynthesis"
+  ],
+  "gold_doc":"p1713"
+ },
+ {
+  "id":"571077ecb654c5140001f909",
+  "question":"Where did the first Huguenot colonists settle?",
+  "gold_answers":[
+   "at the Cape of Good Hope",
+   "Cape of Good Hope",
+   "the Cape of Good Hope"
+  ],
+  "gold_doc":"p0534"
+ },
+ {
+  "id":"56de41504396321400ee2714",
+  "question":"Who did Berengaria of Navarre marry?",
+  "gold_answers":[
+   "Richard the Lion-Heart"
+  ],
+  "gold_doc":"p0135"
+ },
+ {
+  "id":"56f80e1daef2371900625d8d",
+  "question":"What was the first point of the Reformation?",
+  "gold_answers":[
+   "Christ and His salvation",
+   "rediscovery of \"Christ and His salvation\"",
+   "Christ"
+  ],
+  "gold_doc":"p0366"
+ },
+ {
+  "id":"571154c72419e31400955587",
+  "question":"What percentage of electricity was made by steam turbine in the 1990s?",
+  "gold_answers":[
+   "90",
+   "90%"
+  ],
+  "gold_doc":"p0596"
+ },
+ {
+  "id":"56e7535037bdd419002c3e6f",
+  "question":"What objective would be labeled as practical?",
+  "gold_answers":[
+   "skill"
+  ],
+  "gold_doc":"p0298"
+ },
+ {
+  "id":"5730ea71b54a4f140068cce4",
+  "question":"In what year was the Commission on Pan Methodist Cooperation and Union formed?",
+  "gold_answers":[
+   "2000"
+  ],
+  "gold_doc":"p1973"
+ },
+ {
+  "id":"5706143575f01819005e7950",
+  "question":"The Los Angeles Rams are an example of what kind of sports team?",
+  "gold_answers":[
+   "NFL",
+   "Professional"
+  ],
+  "gold_doc":"p0479"
+ },
+ {
+  "id":"57274a8ff1498d1400e8f5bc",
+  "question":"What is the German term for segregating students based on their parents' wealth?",
+  "gold_answers":[
+   "Sonderungsverbot"
+  ],
+  "gold_doc":"p1330"
+ },
+ {
+  "id":"56e122dacd28a01900c67639",
+  "question":"What idea was Tesla a fan of?",
+  "gold_answers":[
+   "eugenics",
+   "imposed selective breeding version of eugenics"
+  ],
+  "gold_doc":"p0231"
+ },
+ {
+  "id":"5726e834dd62a815002e94a4",
+  "question":"To which year has the Antwerp City Hall doors in the V&A collection been dated?",
+  "gold_answers":[
+   "1580"
+  ],
+  "gold_doc":"p1029"
+ },
+ {
+  "id":"56dde2fa66d3e219004dad9b",
+  "question":"What was one of the Norman's major exports?",
+  "gold_answers":[
+   "fighting horsemen"
+  ],
+  "gold_doc":"p0109"
+ },
+ {
+  "id":"5711658e50c2381900b54ad5",
+  "question":"The frequent availability of what substance allowed land-based steam engines to exhaust a great deal of steam?",
+  "gold_answers":[
+   "feed water",
+   "water"
+  ],
+  "gold_doc":"p0617"
+ },
+ {
+  "id":"5733ea04d058e614000b6594",
+  "question":"Who took command of French in spring of 1753?",
+  "gold_answers":[
+   "Paul Marin de la Malgue"
+  ],
+  "gold_doc":"p1995"
+ },
+ {
+  "id":"5726dcbddd62a815002e9320",
+  "question":"How were the men who did tasks like those of today's pharmacists viewed in Japan in the Asuka and Nara periods?",
+  "gold_answers":[
+   "highly respected"
+  ],
+  "gold_doc":"p1204"
+ },
+ {
+  "id":"57273a0d708984140094db0d",
+  "question":"When was the new two-year affiliate agreement approved?",
+  "gold_answers":[
+   "2002"
+  ],
+  "gold_doc":"p1078"
+ },
+ {
+  "id":"5726f7715951b619008f838d",
+  "question":"Why is majority rule used?",
+  "gold_answers":[
+   "the high risk of a conflict of interest and\/or the avoidance of absolute powers",
+   "high risk of a conflict of interest",
+   "high risk of a conflict of interest and\/or the avoidance of absolute powers"
+  ],
+  "gold_doc":"p1222"
+ },
+ {
+  "id":"57376a1bc3c5551400e51ec3",
+  "question":"In what conditions were forces first measured historically?",
+  "gold_answers":[
+   "static equilibrium",
+   "conditions of static equilibrium"
+  ],
+  "gold_doc":"p2035"
+ },
+ {
+  "id":"57300911947a6a140053cfb6",
+  "question":"When did Germanic tribes cross the Rhine to migrate?",
+  "gold_answers":[
+   "5th century",
+   "Migration period"
+  ],
+  "gold_doc":"p1802"
+ },
+ {
+  "id":"57339c16d058e614000b5ec5",
+  "question":"What is the Saxon Garden in Polish?",
+  "gold_answers":[
+   "Ogr\u00f3d Saski"
+  ],
+  "gold_doc":"p0063"
+ },
+ {
+  "id":"5726f90b708984140094d75d",
+  "question":"Who created the photographic series titled Animal Locomotion?",
+  "gold_answers":[
+   "Eadweard Muybridge",
+   "Eadweard Muybridge's"
+  ],
+  "gold_doc":"p1037"
+ },
+ {
+  "id":"5727ed2e3acd2414000df001",
+  "question":"What has the tendency to increase wages in a field or job position?",
+  "gold_answers":[
+   "Competition amongst workers",
+   "high demand",
+   "competition between employers for employees"
+  ],
+  "gold_doc":"p1405"
+ },
+ {
+  "id":"572fffb404bcaa1900d76fef",
+  "question":"When did Europe slowly begin to warm up from the last Ice Age?",
+  "gold_answers":[
+   "22,000 years ago"
+  ],
+  "gold_doc":"p1794"
+ },
+ {
+  "id":"57111ab8a58dae1900cd6c3c",
+  "question":"What protestant religions made Northern European counties safe for Huguenot immigration?",
+  "gold_answers":[
+   "Lutheran and Reformed"
+  ],
+  "gold_doc":"p0572"
+ },
+ {
+  "id":"57274beff1498d1400e8f5e4",
+  "question":"What is the term for an Indian private school?",
+  "gold_answers":[
+   "independent",
+   "independent schools"
+  ],
+  "gold_doc":"p1332"
+ },
+ {
+  "id":"57277632f1498d1400e8f8c4",
+  "question":"What comedy block debuted in 1989 for ABC?",
+  "gold_answers":[
+   "the \"TGIF\" block",
+   "TGIF"
+  ],
+  "gold_doc":"p1138"
+ },
+ {
+  "id":"5726edeff1498d1400e8f024",
+  "question":"When did WJZ-TV in NYC begin broadcasting?",
+  "gold_answers":[
+   "August 10, 1948"
+  ],
+  "gold_doc":"p1068"
+ },
+ {
+  "id":"5737a0acc3c5551400e51f47",
+  "question":"What did Newton's mechanics affect?",
+  "gold_answers":[
+   "idealized point particles",
+   "idealized point particles rather than three-dimensional objects"
+  ],
+  "gold_doc":"p2059"
+ },
+ {
+  "id":"5733d7cbd058e614000b63ab",
+  "question":"In between French and British, what groups controlled land?",
+  "gold_answers":[
+   "native tribes"
+  ],
+  "gold_doc":"p1986"
+ },
+ {
+  "id":"5727c55bff5b5019007d94ce",
+  "question":"Who lead the school back to leading research institution in 2oth century?",
+  "gold_answers":[
+   "James Bryant Conant"
+  ],
+  "gold_doc":"p1357"
+ },
+ {
+  "id":"5730bb522461fd1900a9d011",
+  "question":"Some people describe what between individuals or groups as imperialism or colonialism?",
+  "gold_answers":[
+   "internal strife"
+  ],
+  "gold_doc":"p1922"
+ },
+ {
+  "id":"5727d6154b864d1900163e34",
+  "question":"What is tuition for 2012 - 13 year at Harvard? ",
+  "gold_answers":[
+   "$38,000"
+  ],
+  "gold_doc":"p1368"
+ },
+ {
+  "id":"56e1ded7cd28a01900c67bd4",
+  "question":"Who demonstrated that P= NP implies problems not present in P or NP-complete?",
+  "gold_answers":[
+   "Ladner"
+  ],
+  "gold_doc":"p0275"
+ },
+ {
+  "id":"572a070c6aef0514001551c8",
+  "question":"What did higher material living standards lead to for most of human history?",
+  "gold_answers":[
+   "better health and longer lives"
+  ],
+  "gold_doc":"p1422"
+ },
+ {
+  "id":"57284b904b864d19001648e2",
+  "question":"What are the first buildings the university built knows as today?",
+  "gold_answers":[
+   "the Main Quadrangles",
+   "Main Quadrangles"
+  ],
+  "gold_doc":"p1517"
+ },
+ {
+  "id":"572739a75951b619008f86f7",
+  "question":"Which woman took a leadership role in the Mongol Empire while succession was being determined?",
+  "gold_answers":[
+   "T\u00f6regene Khatun"
+  ],
+  "gold_doc":"p1185"
+ },
+ {
+  "id":"56e1b00ce3433e140042309e",
+  "question":"Turing machines are commonly employed to define what? ",
+  "gold_answers":[
+   "complexity classes"
+  ],
+  "gold_doc":"p0254"
+ },
+ {
+  "id":"56e77c6737bdd419002c401d",
+  "question":"What is an abbreviation for the Church of Jesus Christ of Latter-day Saints?",
+  "gold_answers":[
+   "LDS Church"
+  ],
+  "gold_doc":"p0342"
+ },
+ {
+  "id":"5729f39a6aef05140015514c",
+  "question":"What kind of T cells kill cells that are infected with pathogens?",
+  "gold_answers":[
+   "Killer T cells",
+   "Killer T"
+  ],
+  "gold_doc":"p1244"
+ },
+ {
+  "id":"572654e2708984140094c2b7",
+  "question":"When did the plague return to Europe?",
+  "gold_answers":[
+   "throughout the 14th to 17th centuries",
+   "14th to 17th centuries"
+  ],
+  "gold_doc":"p0906"
+ },
+ {
+  "id":"5730ab63396df91900096260",
+  "question":"Where were the Germanic tribes originally located?",
+  "gold_answers":[
+   "Scandinavia",
+   "Scandinavia and northern Europe",
+   "Scandinavia and northern Europe,"
+  ],
+  "gold_doc":"p1912"
+ },
+ {
+  "id":"57276d7f708984140094dd3f",
+  "question":"ABC had secondary status on the existing stations in what Ohio town?",
+  "gold_answers":[
+   "Youngstown",
+   "WKST-TV in Youngstown"
+  ],
+  "gold_doc":"p1131"
+ },
+ {
+  "id":"572963221d04691400779385",
+  "question":"What is another word for cryptophytes?",
+  "gold_answers":[
+   "cryptomonads"
+  ],
+  "gold_doc":"p1681"
+ },
+ {
+  "id":"572648d1708984140094c15d",
+  "question":"what does vBNS stand for ",
+  "gold_answers":[
+   "The Very high-speed Backbone Network Service",
+   "Very high-speed Backbone Network Service"
+  ],
+  "gold_doc":"p0887"
+ },
+ {
+  "id":"56de15dbcffd8e1900b4b5c8",
+  "question":"Who did Emma Marry?",
+  "gold_answers":[
+   "King Ethelred II",
+   "Ethelred II"
+  ],
+  "gold_doc":"p0121"
+ },
+ {
+  "id":"57288428ff5b5019007da28e",
+  "question":"What Yuan policies did Muslims dislike?",
+  "gold_answers":[
+   "restricting Halal slaughter and other Islamic practices like circumcision",
+   "circumcision"
+  ],
+  "gold_doc":"p1587"
+ },
+ {
+  "id":"56bebb293aeaaa14008c9303",
+  "question":"At what university's facility did the Panthers practice?",
+  "gold_answers":[
+   "San Jose State"
+  ],
+  "gold_doc":"p0023"
+ },
+ {
+  "id":"56f80604a6d7ea1400e17387",
+  "question":"What story has little foundation in truth?",
+  "gold_answers":[
+   "the posting on the door",
+   "posting on the door"
+  ],
+  "gold_doc":"p0361"
+ },
+ {
+  "id":"57115ac550c2381900b54a77",
+  "question":"What type of engines became popular for power generation after piston steam engines?",
+  "gold_answers":[
+   "steam turbines",
+   "internal combustion engines",
+   "Reciprocating piston"
+  ],
+  "gold_doc":"p0599"
+ },
+ {
+  "id":"56e75a9037bdd419002c3ec7",
+  "question":"What is a common punishment in Singapore?",
+  "gold_answers":[
+   "detention"
+  ],
+  "gold_doc":"p0307"
+ },
+ {
+  "id":"57273f9d708984140094db51",
+  "question":"Who was appointed to be ABC's president by Noble in 1950?",
+  "gold_answers":[
+   "Robert Kintner"
+  ],
+  "gold_doc":"p1085"
+ },
+ {
+  "id":"57296f85af94a219006aa403",
+  "question":"Where are pyrenoids found?",
+  "gold_answers":[
+   "The chloroplasts of some hornworts and algae",
+   "some hornworts and algae",
+   "chloroplasts of some hornworts and algae"
+  ],
+  "gold_doc":"p1706"
+ },
+ {
+  "id":"57264e66dd62a815002e811a",
+  "question":"How do ctenophores control buoyancy?",
+  "gold_answers":[
+   "osmotic pressure",
+   "It is uncertain",
+   "rely on osmotic pressure"
+  ],
+  "gold_doc":"p0817"
+ },
+ {
+  "id":"571a484210f8ca1400304fbd",
+  "question":"The atomic number of the periodic table for oxygen?",
+  "gold_answers":[
+   "8"
+  ],
+  "gold_doc":"p0620"
+ },
+ {
+  "id":"56bec98e3aeaaa14008c9455",
+  "question":"Who was on the receiving end of a 45-yard pass from Cam Newton?",
+  "gold_answers":[
+   "Ted Ginn Jr.",
+   "Ted Ginn Jr"
+  ],
+  "gold_doc":"p0049"
+ },
+ {
+  "id":"56e0812c231d4119001ac213",
+  "question":"Who headed the Niagara Falls Cataract Construction Company in 1893?",
+  "gold_answers":[
+   "Richard Dean Adams"
+  ],
+  "gold_doc":"p0173"
+ },
+ {
+  "id":"57291d9e3f37b31900478035",
+  "question":"What has given a boost to manufacturing in recent years?",
+  "gold_answers":[
+   "Kenya's inclusion among the beneficiaries of the US Government's African Growth and Opportunity Act (AGOA)",
+   "AGOA",
+   "African Growth and Opportunity Act"
+  ],
+  "gold_doc":"p1624"
+ },
+ {
+  "id":"5726da89dd62a815002e92b2",
+  "question":"Who oversees a Pharmacy Technician in the UK?",
+  "gold_answers":[
+   "other senior pharmacy technicians",
+   "senior pharmacy technicians"
+  ],
+  "gold_doc":"p1202"
+ },
+ {
+  "id":"5725f39638643c19005acef7",
+  "question":"Who compiled the original surviving Apollo 11 landing data?",
+  "gold_answers":[
+   "Nafzger"
+  ],
+  "gold_doc":"p0743"
+ },
+ {
+  "id":"5726b0985951b619008f7a91",
+  "question":"Who protected Jamukha after he escaped the conflict with Tem\u00fcjin?",
+  "gold_answers":[
+   "the Naimans",
+   "Naimans"
+  ],
+  "gold_doc":"p1159"
+ },
+ {
+  "id":"5725cfd0271a42140099d225",
+  "question":"The Central Pacific Railroad established a station for its new line in what year?",
+  "gold_answers":[
+   "1872"
+  ],
+  "gold_doc":"p0838"
+ },
+ {
+  "id":"5733f7b9d058e614000b66a9",
+  "question":"Whose activities were the French able to gain knowledge of?",
+  "gold_answers":[
+   "Shirley and Johnson.",
+   "British",
+   "British war plans",
+   "Shirley and Johnson"
+  ],
+  "gold_doc":"p2004"
+ },
+ {
+  "id":"5725c7f5271a42140099d1a1",
+  "question":"Who was keeping pressure and showing disagreements for the LOR, even in front of the President?",
+  "gold_answers":[
+   "Wiesner"
+  ],
+  "gold_doc":"p0704"
+ },
+ {
+  "id":"5730b5cc396df919000962d2",
+  "question":"The UMC prohibits the celebration of what type of unions?",
+  "gold_answers":[
+   "same-sex unions",
+   "prohibits the celebration of same-sex unions.",
+   "same-sex"
+  ],
+  "gold_doc":"p1946"
+ },
+ {
+  "id":"572976183f37b31900478431",
+  "question":"What is an alternate way to make starch?",
+  "gold_answers":[
+   "glucose monomers in the chloroplast can be linked together",
+   "glucose monomers",
+   "glucose monomers in the chloroplast"
+  ],
+  "gold_doc":"p1723"
+ },
+ {
+  "id":"57274d9bf1498d1400e8f5f6",
+  "question":"In what year did Malaysia receive its independence?",
+  "gold_answers":[
+   "1957"
+  ],
+  "gold_doc":"p1335"
+ },
+ {
+  "id":"572843304b864d1900164848",
+  "question":"In 1890, who did the university decide to team up with?",
+  "gold_answers":[
+   "several regional colleges and universities",
+   "Des Moines College, Kalamazoo College, Butler University, and Stetson University"
+  ],
+  "gold_doc":"p1512"
+ },
+ {
+  "id":"572a12386aef051400155234",
+  "question":"Drop in the blood levels of cortisol and epinephrine results in increase levels of what hormones?",
+  "gold_answers":[
+   "leptin, pituitary growth hormone, and prolactin",
+   "leptin"
+  ],
+  "gold_doc":"p1273"
+ },
+ {
+  "id":"572663a9f1498d1400e8ddf2",
+  "question":"Why is the second timeline needed? ",
+  "gold_answers":[
+   "second scale shows the most recent eon with an expanded scale",
+   "compresses the most recent era"
+  ],
+  "gold_doc":"p0915"
+ },
+ {
+  "id":"571161092419e314009555d7",
+  "question":"What is an example of a rotary engine without pistons?",
+  "gold_answers":[
+   "Wankel",
+   "the Wankel engine"
+  ],
+  "gold_doc":"p0610"
+ },
+ {
+  "id":"56e1b355e3433e14004230b0",
+  "question":"What type of Turing machine can be characterized by checking multiple possibilities at the same time?",
+  "gold_answers":[
+   "non-deterministic",
+   "non-deterministic Turing machine"
+  ],
+  "gold_doc":"p0256"
+ },
+ {
+  "id":"56f826a7a6d7ea1400e17427",
+  "question":"What did Luther refuse to do?",
+  "gold_answers":[
+   "recant his writings",
+   "recant"
+  ],
+  "gold_doc":"p0374"
+ },
+ {
+  "id":"5709686c200fba1400367f77",
+  "question":"When did BSkyB launch it's HDTV service?",
+  "gold_answers":[
+   "22 May 2006",
+   "on 22 May 2006"
+  ],
+  "gold_doc":"p0495"
+ },
+ {
+  "id":"573088da069b53140083216b",
+  "question":"Where was Friedrich Ratzel born?",
+  "gold_answers":[
+   "Germany"
+  ],
+  "gold_doc":"p1893"
+ },
+ {
+  "id":"573735e8c3c5551400e51e71",
+  "question":"What concept did philosophers in antiquity use to study simple machines?",
+  "gold_answers":[
+   "force",
+   "the concept of force"
+  ],
+  "gold_doc":"p2023"
+ },
+ {
+  "id":"5725b81b271a42140099d097",
+  "question":"Which name is also used to describe the Amazon rainforest in English?",
+  "gold_answers":[
+   "also known in English as Amazonia or the Amazon Jungle,",
+   "Amazonia or the Amazon Jungle",
+   "Amazonia"
+  ],
+  "gold_doc":"p0785"
+ },
+ {
+  "id":"572995d46aef051400154fe8",
+  "question":"Assuming p is a prime other than 2 or 5, then, according to Fermat's theorem, what type of decimal will 1\/p always be?",
+  "gold_answers":[
+   "a recurring decimal",
+   "recurring"
+  ],
+  "gold_doc":"p1754"
+ },
+ {
+  "id":"5726caaaf1498d1400e8eb5c",
+  "question":"What was the first international event broadcast by ABC?",
+  "gold_answers":[
+   "coronation of Queen Elizabeth II",
+   "the coronation of Queen Elizabeth II"
+  ],
+  "gold_doc":"p1058"
+ },
+ {
+  "id":"57273cca708984140094db33",
+  "question":"Who normally manages a construction job?",
+  "gold_answers":[
+   "An architect",
+   "architect"
+  ],
+  "gold_doc":"p1302"
+ },
+ {
+  "id":"5726219489a1e219009ac2ce",
+  "question":"How is packet mode communication implemented ",
+  "gold_answers":[
+   "with or without intermediate forwarding nodes"
+  ],
+  "gold_doc":"p0867"
+ },
+ {
+  "id":"5730040f947a6a140053cf4c",
+  "question":"Some elements of the Brotherhood directed what action against the government?",
+  "gold_answers":[
+   "violence"
+  ],
+  "gold_doc":"p1861"
+ },
+ {
+  "id":"56e759bb00c9c71400d77000",
+  "question":"What is a common practice in official corporal punishment?",
+  "gold_answers":[
+   "caning"
+  ],
+  "gold_doc":"p0306"
+ },
+ {
+  "id":"57265e455951b619008f70bb",
+  "question":"If there is a conflict between EU law and national law, which law take precedence?",
+  "gold_answers":[
+   "EU law",
+   "EU law has primacy"
+  ],
+  "gold_doc":"p0756"
+ },
+ {
+  "id":"5727f746ff5b5019007d9960",
+  "question":"What was the name of the first episode of the new Doctor Who series?",
+  "gold_answers":[
+   "Rose"
+  ],
+  "gold_doc":"p1452"
+ },
+ {
+  "id":"5726534d708984140094c26d",
+  "question":"What does Graham Twigg propose about the spread of disease?",
+  "gold_answers":[
+   "a form of anthrax",
+   "was a form of anthrax",
+   "the cause was a form of anthrax"
+  ],
+  "gold_doc":"p0904"
+ },
+ {
+  "id":"5711669550c2381900b54adf",
+  "question":"What is the Rankine cycle sometimes called?",
+  "gold_answers":[
+   "practical Carnot cycle",
+   "a practical Carnot cycle"
+  ],
+  "gold_doc":"p0619"
+ },
+ {
+  "id":"56e1cbe2cd28a01900c67bac",
+  "question":"What is the most frequently employed type of reduction?",
+  "gold_answers":[
+   "polynomial-time reduction",
+   "polynomial-time"
+  ],
+  "gold_doc":"p0270"
+ },
+ {
+  "id":"5726f755708984140094d737",
+  "question":"In which galleries are the French paintings donated by Jones displayed?",
+  "gold_answers":[
+   "continental art 1600\u20131800",
+   "of continental art 1600\u20131800",
+   "galleries of continental art"
+  ],
+  "gold_doc":"p1036"
+ },
+ {
+  "id":"571166352419e314009555f1",
+  "question":"What do nuclear power plants heat to create electricity?",
+  "gold_answers":[
+   "water"
+  ],
+  "gold_doc":"p0618"
+ },
+ {
+  "id":"57282dfb4b864d1900164668",
+  "question":"Boycotting, refusing to pay taxes, sit ins, and draft dodging all make what harder?",
+  "gold_answers":[
+   "system to function",
+   "for a system to function"
+  ],
+  "gold_doc":"p1289"
+ },
+ {
+  "id":"5726f2bcf1498d1400e8f0bc",
+  "question":"Approximately how many British oil paintings does the museum have?",
+  "gold_answers":[
+   "1130"
+  ],
+  "gold_doc":"p1034"
+ },
+ {
+  "id":"5729735c3f37b319004783fb",
+  "question":"When do chloroplasts spread out flat?",
+  "gold_answers":[
+   "low-light conditions",
+   "In low-light conditions"
+  ],
+  "gold_doc":"p1716"
+ },
+ {
+  "id":"56bebc383aeaaa14008c931f",
+  "question":"What color was featured in promotions related to Super Bowl 50?",
+  "gold_answers":[
+   "gold"
+  ],
+  "gold_doc":"p0025"
+ },
+ {
+  "id":"572754fff1498d1400e8f660",
+  "question":"Who is required to verify and have existing utility lines marked?",
+  "gold_answers":[
+   "contractors"
+  ],
+  "gold_doc":"p1319"
+ },
+ {
+  "id":"57332a734776f41900660726",
+  "question":"How long was Warsaw the capital of the Polish-Lithuanian Commonwealth?",
+  "gold_answers":[
+   "until 1796"
+  ],
+  "gold_doc":"p0078"
+ },
+ {
+  "id":"57286dfa2ca10214002da332",
+  "question":"When was Kublai's administration running out of money?",
+  "gold_answers":[
+   "after 1279"
+  ],
+  "gold_doc":"p1558"
+ },
+ {
+  "id":"56bec0dd3aeaaa14008c9357",
+  "question":"On what television station could an American viewer watch the game?",
+  "gold_answers":[
+   "CBS"
+  ],
+  "gold_doc":"p0032"
+ },
+ {
+  "id":"572a142e3f37b319004786b9",
+  "question":"Complement proteins bind to what kind of molecules on the surface of microbes in order to elicit an immune response?",
+  "gold_answers":[
+   "carbohydrates"
+  ],
+  "gold_doc":"p1274"
+ }
+]

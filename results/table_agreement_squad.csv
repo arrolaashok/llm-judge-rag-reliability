@@ -1,0 +1,4 @@
+judge,n,kappa_vs_auto,kappa_95CI,spearman_vs_f1,spearman_95CI,parse_fail,kappa_vs_human,n_human
+qwen2_5_7b,300,0.239,"[0.16, 0.32]",0.406,"[0.29, 0.51]",0,0.247,50
+gemma2_9b,300,0.462,"[0.34, 0.58]",0.514,"[0.41, 0.62]",0,0.483,50
+ensemble,300,0.46,"[0.34, 0.57]",0.449,"[0.35, 0.55]",0,0.513,50

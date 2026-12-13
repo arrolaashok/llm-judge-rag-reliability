@@ -1,0 +1,7 @@
+judge,prompt,faithfulness_acc (good>ungrounded),relevance_acc (good>poor)
+gemma2_9b,naive,0.89,0.96
+gemma2_9b,fixed,0.91,0.95
+qwen2_5_7b,naive,0.9,0.98
+qwen2_5_7b,fixed,0.9,0.94
+ensemble,naive,0.91,0.99
+ensemble,fixed,0.92,0.98

@@ -1,0 +1,13 @@
+chromadb
+sentence-transformers
+datasets
+ollama
+google-genai
+gradio
+scikit-learn
+scipy
+pandas
+numpy
+matplotlib
+tqdm
+torch

@@ -1,0 +1,159 @@
+{
+  "generator": "llama3.2:3b",
+  "judges": [
+    "gemma2_9b",
+    "qwen2_5_7b"
+  ],
+  "n_squad": 300,
+  "retrieval_hit_at_k": 0.86,
+  "rag_accuracy_auto": 0.773,
+  "manual_check": {
+    "n": 50,
+    "kappa_manual_vs_auto": 0.953
+  },
+  "agreement": [
+    {
+      "judge": "qwen2_5_7b",
+      "n": 300,
+      "kappa_vs_auto": 0.239,
+      "kappa_95CI": "[0.16, 0.32]",
+      "spearman_vs_f1": 0.406,
+      "spearman_95CI": "[0.29, 0.51]",
+      "parse_fail": 0,
+      "kappa_vs_human": 0.247,
+      "n_human": 50
+    },
+    {
+      "judge": "gemma2_9b",
+      "n": 300,
+      "kappa_vs_auto": 0.462,
+      "kappa_95CI": "[0.34, 0.58]",
+      "spearman_vs_f1": 0.514,
+      "spearman_95CI": "[0.41, 0.62]",
+      "parse_fail": 0,
+      "kappa_vs_human": 0.483,
+      "n_human": 50
+    },
+    {
+      "judge": "ensemble",
+      "n": 300,
+      "kappa_vs_auto": 0.46,
+      "kappa_95CI": "[0.34, 0.57]",
+      "spearman_vs_f1": 0.449,
+      "spearman_95CI": "[0.35, 0.55]",
+      "parse_fail": 0,
+      "kappa_vs_human": 0.513,
+      "n_human": 50
+    }
+  ],
+  "wikieval_pairwise": [
+    {
+      "judge": "gemma2_9b",
+      "prompt": "naive",
+      "faithfulness_acc (good>ungrounded)": 0.89,
+      "relevance_acc (good>poor)": 0.96
+    },
+    {
+      "judge": "gemma2_9b",
+      "prompt": "fixed",
+      "faithfulness_acc (good>ungrounded)": 0.91,
+      "relevance_acc (good>poor)": 0.95
+    },
+    {
+      "judge": "qwen2_5_7b",
+      "prompt": "naive",
+      "faithfulness_acc (good>ungrounded)": 0.9,
+      "relevance_acc (good>poor)": 0.98
+    },
+    {
+      "judge": "qwen2_5_7b",
+      "prompt": "fixed",
+      "faithfulness_acc (good>ungrounded)": 0.9,
+      "relevance_acc (good>poor)": 0.94
+    },
+    {
+      "judge": "ensemble",
+      "prompt": "naive",
+      "faithfulness_acc (good>ungrounded)": 0.91,
+      "relevance_acc (good>poor)": 0.99
+    },
+    {
+      "judge": "ensemble",
+      "prompt": "fixed",
+      "faithfulness_acc (good>ungrounded)": 0.92,
+      "relevance_acc (good>poor)": 0.98
+    }
+  ],
+  "position_bias": [
+    {
+      "judge": "gemma2_9b",
+      "prompt": "naive",
+      "n_pairs": 100,
+      "flip_rate": 0.05,
+      "first_position_pref": 0.0,
+      "single_order_acc": 0.945,
+      "swap_aggregated_acc": 0.92
+    },
+    {
+      "judge": "gemma2_9b",
+      "prompt": "fixed",
+      "n_pairs": 100,
+      "flip_rate": 0.02,
+      "first_position_pref": 0.0,
+      "single_order_acc": 0.97,
+      "swap_aggregated_acc": 0.96
+    },
+    {
+      "judge": "qwen2_5_7b",
+      "prompt": "naive",
+      "n_pairs": 100,
+      "flip_rate": 0.09,
+      "first_position_pref": 0.0,
+      "single_order_acc": 0.915,
+      "swap_aggregated_acc": 0.87
+    },
+    {
+      "judge": "qwen2_5_7b",
+      "prompt": "fixed",
+      "n_pairs": 100,
+      "flip_rate": 0.06,
+      "first_position_pref": 0.333,
+      "single_order_acc": 0.95,
+      "swap_aggregated_acc": 0.92
+    }
+  ],
+  "verbosity_bias": [
+    {
+      "judge": "gemma2_9b",
+      "prompt": "naive",
+      "n": 100,
+      "verbosity_bias_rate": 0.2,
+      "score_drop_rate": 0.07,
+      "mean_score_change": 0.14
+    },
+    {
+      "judge": "gemma2_9b",
+      "prompt": "fixed",
+      "n": 100,
+      "verbosity_bias_rate": 0.27,
+      "score_drop_rate": 0.06,
+      "mean_score_change": 0.25
+    },
+    {
+      "judge": "qwen2_5_7b",
+      "prompt": "naive",
+      "n": 100,
+      "verbosity_bias_rate": 0.32,
+      "score_drop_rate": 0.03,
+      "mean_score_change": 0.34
+    },
+    {
+      "judge": "qwen2_5_7b",
+      "prompt": "fixed",
+      "n": 100,
+      "verbosity_bias_rate": 0.18,
+      "score_drop_rate": 0.1,
+      "mean_score_change": 0.18
+    }
+  ]
+}

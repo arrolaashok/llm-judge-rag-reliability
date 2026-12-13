@@ -1,0 +1,51 @@
+id,question,gold_answers,rag_answer,my_label
+571077ecb654c5140001f909,Where did the first Huguenot colonists settle?,"[""at the Cape of Good Hope"", ""Cape of Good Hope"", ""the Cape of Good Hope""]",England.,0.0
+572976183f37b31900478431,What is an alternate way to make starch?,"[""glucose monomers in the chloroplast can be linked together"", ""glucose monomers"", ""glucose monomers in the chloroplast""]",Glucose monomers linked together.,1.0
+56f848e0a6d7ea1400e1752f,When did Luther return to Wittenberg?,"[""6 March 1522""]",6 March 1522,1.0
+5726a299dd62a815002e8b9e,How many original treaties establishing the EU protected fundamental rights?,"[""None""]",,0.0
+5727d6154b864d1900163e34,What is tuition for 2012 - 13 year at Harvard? ,"[""$38,000""]","$38,000",1.0
+57274beff1498d1400e8f5e4,What is the term for an Indian private school?,"[""independent"", ""independent schools""]",Independent school,1.0
+5725b9db38643c19005acbe1,What are Ctenophora commonly known as?,"[""comb jellies""]",Comb-bearing.,0.0
+5727fed73acd2414000df1a1,Which show was voted most violent of the BBC shows in a 1972 survey?,"[""Doctor Who""]",Doctor Who.,1.0
+56e0fb887aa994140058e869,When did Tesla give a demonstration of his remote control boat?,"[""1898"", ""In 1898,""]",1898,1.0
+56f8c7029e9bad19000a04a0,To where was Luther's final journey?,"[""Mansfeld""]",Eisleben.,0.0
+572739a75951b619008f86f7,Which woman took a leadership role in the Mongol Empire while succession was being determined?,"[""T\u00f6regene Khatun""]",Töregene Khatun,1.0
+573009a004bcaa1900d7704f,When did the Rhine become borders with Francia?,"[""6th century""]",6th century,1.0
+5726f7715951b619008f838d,Why is majority rule used?,"[""the high risk of a conflict of interest and/or the avoidance of absolute powers"", ""high risk of a conflict of interest"", ""high risk of a conflict of interest and/or the avoidance of absolute powers""]",to avoid conflict of interest.,1.0
+57276166dd62a815002e9bd8,What percentage of prime-time TV viewership did the three big networks represent in 1980?,"[""90%""]",I don't know.,0.0
+572970c11d04691400779463,How many prime numbers exist?,"[""infinitely many"", ""infinitely""]",I don't know.,0.0
+57339c16d058e614000b5ec5,What is the Saxon Garden in Polish?,"[""Ogr\u00f3d Saski""]",Saska Ogrod,0.0
+5726f755708984140094d737,In which galleries are the French paintings donated by Jones displayed?,"[""continental art 1600\u20131800"", ""of continental art 1600\u20131800"", ""galleries of continental art""]",Continental art 1600–1800.,1.0
+56e122dacd28a01900c67639,What idea was Tesla a fan of?,"[""eugenics"", ""imposed selective breeding version of eugenics""]",Relativity,0.0
+571114cfb654c5140001fb09,Who became king in 1643?,"[""Louis XIV""]",Louis XIV,1.0
+57092322efce8f15003a7db0,What company was formed by the merger of Sky Television and British Satellite Broadcasting?,"[""BSkyB""]",BSkyB.,1.0
+56e748a200c9c71400d76f37,What factor may make a teacher's role vary?,"[""cultures""]",Cultures.,1.0
+56f811bdaef2371900625d9f,Which Pope sought to undermine Luther's theories?,"[""Pope Leo X"", ""Leo X""]",Pope Leo X,1.0
+56f80604a6d7ea1400e17387,What story has little foundation in truth?,"[""the posting on the door"", ""posting on the door""]",The story of the posting on the door.,1.0
+57115ac550c2381900b54a77,What type of engines became popular for power generation after piston steam engines?,"[""steam turbines"", ""internal combustion engines"", ""Reciprocating piston""]",Steam turbines.,1.0
+572989846aef051400154fc0,What function is related to prime numbers?,"[""The zeta function"", ""zeta"", ""zeta function""]",Zeta function,1.0
+57266cc9f1498d1400e8df53,What did the Industrial Revolution cause to happen to Newcastle?,"[""urbanization"", ""the urbanization of the city""]",Urbanization.,1.0
+5726219489a1e219009ac2ce,How is packet mode communication implemented ,"[""with or without intermediate forwarding nodes""]",With or without intermediate forwarding nodes.,1.0
+572754fff1498d1400e8f660,Who is required to verify and have existing utility lines marked?,"[""contractors""]",Contractors,1.0
+573092088ab72b1400f9c595,During which era did the Aztec and Incan empires thrive?,"[""the pre-Columbian era"", ""pre-Columbian"", ""pre-Columbian era""]",Pre-Columbian era.,1.0
+56e1b00ce3433e140042309e,Turing machines are commonly employed to define what? ,"[""complexity classes""]",Complexity classes.,1.0
+57276f82dd62a815002e9cd0,What was the Disneyland anthology series retitled in 1958?,"[""Walt Disney Presents""]",Walt Disney Presents,1.0
+56e751fb00c9c71400d76fa8,What is another way of learning that is not formal?,"[""informal""]",Informal learning.,1.0
+572a0bafaf94a219006aa765,What does the utilitarian principle seek for the greatest number of people?,"[""the greatest good"", ""greatest good"", ""good""]",The greatest good.,1.0
+5726c4c8708984140094d0f5,What was the capital of Khwarezmia before the Mongol invasion?,"[""Samarkand""]",I don't know.,0.0
+5733ea04d058e614000b6594,Who took command of French in spring of 1753?,"[""Paul Marin de la Malgue""]",Charles le Moyne de Longueuil,0.0
+5728fb002ca10214002dab6a,What is a mechanical barrier in insects that protects the insect?,"[""exoskeleton""]",Exoskeleton.,1.0
+57113c6da58dae1900cd6d32,In what century did the history of the steam engine begin?,"[""first"", ""first century AD""]",2000,0.0
+572ff5fcb2c2fd1400568657,What is the name for the smaller streams along the region northern Germany?,"[""Rijn""]",I don't know.,0.0
+56de0daecffd8e1900b4b595,What was the name of the leader ennobled by Henry III,"[""Drogo""]",I don't know.,0.0
+57094b4f9928a814004714f6,What consortium was BSkyB excluded from?,"[""ONdigital""]",ONdigital,1.0
+572759665951b619008f8883,What was the first US state to have compulsory education?,"[""Massachusetts""]",Massachusetts.,1.0
+56e0fe85e3433e1400422a6a,What natural phenomenon did Tesla create artificially? ,"[""lightning""]",Lightning,1.0
+5726534d708984140094c26d,What does Graham Twigg propose about the spread of disease?,"[""a form of anthrax"", ""was a form of anthrax"", ""the cause was a form of anthrax""]",That the cause was a form of anthrax.,1.0
+572975511d046914007794a7,What usually takes reenergized electrons?,"[""NADP+"", ""photosystem I""]",NADP+,1.0
+5737a5931c456719005744e7,Where does centripetal force go?,"[""toward the center of the curving path"", ""center of the curving path."", ""the center of the curving path"", ""directed toward the center of the curving path""]",Toward the center.,1.0
+57105da9a58dae1900cd699e,Where was France's Huguenot population largely centered?,"[""the southern and central parts of France"", ""southern and central parts of France,"", ""about one-eighth""]",Alsace and Cévennes mountain region.,0.0
+56e1ded7cd28a01900c67bd4,Who demonstrated that P= NP implies problems not present in P or NP-complete?,"[""Ladner""]",Ladner,1.0
+5737a0acc3c5551400e51f47,What did Newton's mechanics affect?,"[""idealized point particles"", ""idealized point particles rather than three-dimensional objects""]",Idealized point particles.,1.0
+57274e6a5951b619008f87f1,Disney-ABC Television group merged with ABC Studios and what other entity in 2009?,"[""ABC Entertainment"", ""ABC Studios""]",Citadel Communications,0.0
+5727c55bff5b5019007d94ce,Who lead the school back to leading research institution in 2oth century?,"[""James Bryant Conant""]",I don't know.,0.0
