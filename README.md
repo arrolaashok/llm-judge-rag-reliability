@@ -88,7 +88,12 @@ SQuAD + WikiEval ─► MiniLM embeddings ─► ChromaDB ─► Llama 3.2 3B (R
 | ⑦ Ask & judge | [07_ask_and_judge.png](docs/screenshots/07_ask_and_judge.png) · [07_judge_disagreement.png](docs/screenshots/07_judge_disagreement.png) |
 | ⑧ Bias playground | [08_verbosity_bias.png](docs/screenshots/08_verbosity_bias.png) |
 
-A full step-by-step explanation of the run is in [docs/Execution_Walkthrough_LLM_Judge_RAG.docx](docs/Execution_Walkthrough_LLM_Judge_RAG.docx).
+## Documentation and paper
+| Document | File |
+|---|---|
+| **Complete project documentation** (problem, design, methodology, how to run, screenshots, results, challenges) | [docs/Project_Documentation.docx](docs/Project_Documentation.docx) |
+| **IEEE research paper (Word)** | [paper/IEEE_Paper_LLM_Judge_RAG.docx](paper/IEEE_Paper_LLM_Judge_RAG.docx) |
+| **IEEE research paper (LaTeX source)** | [paper/IEEE_Paper_LaTeX.zip](paper/IEEE_Paper_LaTeX.zip) |
 
 ## Repository structure
 ```
@@ -96,8 +101,11 @@ A full step-by-step explanation of the run is in [docs/Execution_Walkthrough_LLM
 ├── requirements.txt
 ├── README.md
 ├── docs/
-│   ├── Execution_Walkthrough_LLM_Judge_RAG.docx   # step-by-step explanation with screenshots
-│   └── screenshots/                               # app screenshots from the run
+│   ├── Project_Documentation.docx   # complete end-to-end project documentation
+│   └── screenshots/                 # app screenshots from the run
+├── paper/
+│   ├── IEEE_Paper_LLM_Judge_RAG.docx
+│   └── IEEE_Paper_LaTeX.zip         # main.tex, refs.bib, IEEEtran.bst, figures
 ├── data/
 │   ├── squad_questions.json        # 300 test questions + gold answers
 │   ├── wikieval.json
